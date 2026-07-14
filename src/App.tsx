@@ -1,5 +1,8 @@
+import TodoApp from "./TodoApp";
+
 function App() {
-  return;
+  // TODO4: Render ออกมาใน App.tsx
+  return <TodoApp />;
 }
 
 export default App;
